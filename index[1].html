@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pokharel Gyan Chautari is a free educational question and answer community. Ask, share and learn together.">
+  <title>Pokharel Gyan Chautari | Ask. Share. Learn.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">P</span><span>Pokharel <b>Gyan Chautari</b><small>प्रश्न सोधौँ • ज्ञान बाँडौँ</small></span></a>
+    <nav><a href="#questions" data-en="Questions" data-ne="प्रश्नहरू">Questions</a><a href="#subjects" data-en="Subjects" data-ne="विषयहरू">Subjects</a><a href="#about" data-en="About" data-ne="हाम्रो बारेमा">About</a></nav>
+    <div class="header-actions"><button id="languageBtn" class="language">नेपाली</button><a class="login-link" href="#ask">Ask a question</a></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow" data-en="A FREE STUDENT LEARNING COMMUNITY" data-ne="निःशुल्क विद्यार्थी सिकाइ समुदाय">A FREE STUDENT LEARNING COMMUNITY</span>
+        <h1 data-en="Questions become easier when we learn together." data-ne="सँगै सिक्दा प्रश्नहरूको उत्तर सजिलो हुन्छ।">Questions become easier when we learn together.</h1>
+        <p data-en="Ask academic questions, share what you know, and help other students grow." data-ne="शैक्षिक प्रश्न सोध्नुहोस्, आफ्नो ज्ञान बाँड्नुहोस् र अरू विद्यार्थीलाई सहयोग गर्नुहोस्।">Ask academic questions, share what you know, and help other students grow.</p>
+        <div class="hero-actions"><a class="button primary" href="#ask" data-en="Ask a question" data-ne="प्रश्न सोध्नुहोस्">Ask a question</a><a class="button secondary" href="#questions" data-en="Explore questions" data-ne="प्रश्नहरू हेर्नुहोस्">Explore questions</a></div>
+        <div class="hero-note"><span>✓</span> Free to use <span>✓</span> Student-focused <span>✓</span> Learn together</div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="art-circle"></div><div class="art-card card-one"><span>Q</span><b>Ask anything</b><small>Every question matters.</small></div><div class="art-card card-two"><span class="check">✓</span><b>Share an answer</b><small>Help someone learn.</small></div><div class="art-book">📚</div></div>
+    </section>
+
+    <section class="stats"><div><b>Open to everyone</b><span>Learn at your own pace</span></div><div><b>Many subjects</b><span>Explore what you study</span></div><div><b>One community</b><span>Help each other grow</span></div></section>
+
+    <section id="subjects" class="section">
+      <div class="section-heading"><div><span class="eyebrow">EXPLORE</span><h2 data-en="Browse by subject" data-ne="विषय अनुसार खोज्नुहोस्">Browse by subject</h2><p data-en="Find questions from the subjects you are learning." data-ne="तपाईंले पढिरहेका विषयका प्रश्नहरू खोज्नुहोस्।">Find questions from the subjects you are learning.</p></div></div>
+      <div class="subject-grid" id="subjectGrid">
+        <button class="subject active" data-subject="All"><span>✦</span>All subjects</button>
+        <button class="subject" data-subject="Mathematics"><span>∑</span>Mathematics</button>
+        <button class="subject" data-subject="Science"><span>⚛</span>Science</button>
+        <button class="subject" data-subject="English"><span>Aa</span>English</button>
+        <button class="subject" data-subject="Computer"><span>⌘</span>Computer</button>
+        <button class="subject" data-subject="Accounting"><span>▤</span>Accounting</button>
+        <button class="subject" data-subject="Economics"><span>↗</span>Economics</button>
+        <button class="subject" data-subject="Other"><span>＋</span>Other</button>
+      </div>
+    </section>
+
+    <section id="ask" class="ask-panel">
+      <div><span class="eyebrow">GOT A QUESTION?</span><h2 data-en="Ask the learning community." data-ne="सिकाइ समुदायलाई प्रश्न सोध्नुहोस्।">Ask the learning community.</h2><p data-en="Share your question clearly. Someone may know just the answer you need." data-ne="आफ्नो प्रश्न स्पष्ट रूपमा राख्नुहोस्। कसैसँग तपाईंलाई चाहिएको उत्तर हुन सक्छ।">Share your question clearly. Someone may know just the answer you need.</p></div>
+      <form id="questionForm">
+        <label for="questionTitle">Your question</label><input id="questionTitle" maxlength="160" placeholder="e.g. How do I solve this algebra problem?" required>
+        <label for="questionSubject">Subject</label><select id="questionSubject" required><option value="">Choose a subject</option><option>Mathematics</option><option>Science</option><option>English</option><option>Computer</option><option>Accounting</option><option>Economics</option><option>Other</option></select>
+        <label for="questionDetails">More details (optional)</label><textarea id="questionDetails" rows="3" maxlength="1000" placeholder="Add details to explain what you need help with..."></textarea>
+        <button class="button primary" type="submit">Post question <span>→</span></button>
+        <p class="form-note">Demo mode: questions are saved in this browser only.</p>
+      </form>
+    </section>
+
+    <section id="questions" class="section questions-section">
+      <div class="section-heading question-heading"><div><span class="eyebrow">COMMUNITY</span><h2 data-en="Recent questions" data-ne="हालका प्रश्नहरू">Recent questions</h2><p data-en="Explore questions and contribute an answer." data-ne="प्रश्नहरू हेर्नुहोस् र उत्तर दिनुहोस्।">Explore questions and contribute an answer.</p></div><input id="searchInput" class="search" type="search" placeholder="Search questions..."></div>
+      <div id="questionList" class="question-list"></div>
+      <p id="emptyState" class="empty" hidden>No questions found. Be the first to ask one!</p>
+    </section>
+
+    <section id="about" class="about"><div class="about-icon">✦</div><div><span class="eyebrow">OUR PURPOSE</span><h2>Knowledge grows when it is shared.</h2><p>Pokharel Gyan Chautari is a free educational question-and-answer platform built to encourage curiosity, helpful discussions, and collaborative learning.</p><b>Ask Questions. Share Answers. Learn Together.</b></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">P</span><span>Pokharel <b>Gyan Chautari</b><small>प्रश्न सोधौँ • ज्ञान बाँडौँ</small></span></a><p>© <span id="year"></span> Pokharel Gyan Chautari. Made for learners.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
